@@ -1,16 +1,16 @@
-## Hi there 👋
+### Привет! Я Влад — Python Backend & Telegram Bot Developer 👋
 
-<!--
-**vladisq-dev/vladisq-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю асинхронных Telegram-ботов под ключ, системы автоматизации сбора заявок (мини-CRM) и парсеры данных. Пишу чистый, модульный код с упором на отказоустойчивость и скорость работы.
 
-Here are some ideas to get you started:
+#### 🛠 Мой основной стек:
+* **Язык:** Python 3.12+ (асинхронность `asyncio`, типизация, PEP 8)
+* **Telegram Bot API:** `aiogram 3.x` (FSM, кастомные фильтры, мидлвари, инлайн-интерфейсы)
+* **Базы данных:** SQLite (`aiosqlite`, WAL-режим, индексация), проектирование схем БД
+* **Инструменты:** Git, GitHub, Linux / Windows, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Ключевые проекты в портфолио:
+1. **[Telegram Lead & Mini-CRM Bot](https://github.com)** — коммерческий шаблон бота для приёма заявок с валидацией контактов, админ-панелью, выгрузкой в CSV и антиспам-защитой.
+2. **Language Trainer Bot** *(в разработке)* — интерактивный тренажёр для изучения китайского (HSK) и английского языков с интервальным повторением.
+
+#### 📬 Связь со мной:
+* **Telegram:** `@gaspard_sacreterre`
